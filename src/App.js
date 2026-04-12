@@ -729,7 +729,7 @@ function FinalScreen({ sortedTeams, onReset, fanfare }) {
 
       {phase >= 3 && (
         <button style={{ ...S.btn('primary'), animation: 'fade-in-up .7s ease' }} onClick={onReset}>
-          Зіграти ще раз1
+          Зіграти ще раз
         </button>
       )}
     </div>
